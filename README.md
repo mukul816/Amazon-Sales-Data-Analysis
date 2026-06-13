@@ -145,82 +145,131 @@ The model was evaluated using:
 
 # Key Insights from the Analysis
 
-## Customer Rating Insights
+##  Exploratory Data Analysis (EDA) Insights
 
-* Most products have ratings between 4 and 5.
-* Overall customer satisfaction is high.
+### Product Category Analysis
 
----
+* USB Cables emerged as the most common product category with over 200 products.
+* Electronics and accessories dominate the Amazon marketplace, indicating strong consumer demand in these segments.
+* A small number of categories contribute a large share of total products listed.
 
-## Pricing Insights
+### Customer Rating Analysis
 
-* Actual price and discounted price show a strong positive relationship.
-* Expensive products generally remain expensive even after discounts.
+* Most products have ratings between 4.0 and 4.5 stars.
+* Very few products received ratings below 3.5 stars.
+* Overall customer satisfaction across the dataset is highly positive.
 
-Relationship observed:
+### Pricing Analysis
 
-Discounted\ Price \propto Actual\ Price
+* A strong positive relationship exists between actual price and discounted price.
+* Premium products maintain higher discounted prices despite large discounts.
+* The dataset contains both budget-friendly and premium product segments.
 
----
+### Discount Analysis
 
-## Discount Insights
+* Most products offer discounts ranging from 40% to 80%.
+* Several products provide discounts exceeding 90%.
+* Electronic accessories tend to receive the highest discount percentages.
 
-* Most products provide moderate discounts.
-* Extremely high discounts are less common.
+### Reviews and Customer Engagement
 
----
+* Products with the highest review counts indicate strong customer trust and market presence.
+* Amazon Basics products received some of the highest customer engagement levels.
+* Review counts vary significantly across product categories.
 
-## Product Popularity Insights
+### Correlation Analysis
 
-* A few products receive significantly higher review counts.
-* Customer engagement is concentrated around popular products.
-
----
-
-## Category Insights
-
-* Electronics and accessories dominate the dataset.
-* Some categories consistently achieve better ratings.
-
----
-
-## Machine Learning Insights
-
-* Pricing and discount variables alone are not strong predictors of customer ratings.
-* Customer ratings are influenced by additional factors such as:
-
-  * Product quality
-  * Brand reputation
-  * Customer experience
+* Actual Price and Discounted Price show the strongest positive correlation.
+* Product ratings have a weak relationship with pricing and discount variables.
+* Customer satisfaction appears to be influenced more by product quality than pricing strategies.
 
 ---
 
-# Conclusion
+##  Feature Engineering Insights
 
-This project demonstrates an end-to-end Data Analytics and Machine Learning workflow using an e-commerce dataset.
+### Savings Analysis
 
-The analysis successfully transformed raw Amazon sales data into meaningful business insights related to:
+* Calculated customer savings using the difference between actual and discounted prices.
+* High-value products generated the largest absolute savings.
+* Savings metrics provided deeper insights into promotional effectiveness.
 
-* Customer behavior
-* Pricing strategies
-* Discount effectiveness
-* Product performance
+### Price Segmentation
 
-The project also highlights how Machine Learning can be applied to predict customer ratings and support data-driven business decisions.
+* Products were categorized into Low, Medium, High, and Premium price segments.
+* The majority of products belong to the Medium Price category.
+* Premium products represent a smaller but valuable market segment.
+
+### Rating Segmentation
+
+* Most products were classified as Excellent or Good based on customer ratings.
+* Very few products fell into Average or Poor rating categories.
+* The marketplace demonstrates strong overall product performance.
+
+### Review Segmentation
+
+* Most products received medium to high customer engagement.
+* Only a small percentage of products achieved very high review volumes.
 
 ---
 
-# Future Improvements
+##  Visualization Insights
 
-Future enhancements for this project may include:
+### Category Distribution
 
-* Recommendation System
-* Sentiment Analysis on Reviews
-* Advanced Machine Learning Models
-* Interactive Dashboard using Power BI or Tableau
-* Deployment using Streamlit or Flask
+* Product inventory is concentrated in a limited number of high-demand categories.
+* Electronic accessories account for a significant share of total listings.
+
+### Rating Distribution
+
+* Customer ratings are heavily concentrated above 4 stars.
+* Rating consistency indicates strong product quality across the platform.
+
+### Price Distribution
+
+* Product prices are right-skewed with a few high-priced outliers.
+* Most products are positioned within affordable and mid-range price segments.
+
+### Discount Distribution
+
+* Discounts are widely used as a marketing strategy across product categories.
+* High-discount products form a significant portion of the marketplace.
 
 ---
+
+##  Machine Learning Insights
+
+### Rating Prediction Model
+
+* Built a machine learning model to predict product ratings using pricing and review-related features.
+* Evaluated model performance using MAE, RMSE, MSE, and R² Score.
+
+### Key Findings
+
+* Pricing variables explain only a small portion of rating variation.
+* Product ratings are influenced by factors beyond price and discounts.
+* Customer experience, product quality, and brand reputation likely play a more significant role in determining ratings.
+
+### Feature Importance
+
+* Savings amount and rating count were among the most influential features.
+* Actual price and discounted price had comparatively lower predictive power.
+
+---
+
+##  Business Recommendations
+
+* Focus marketing efforts on high-performing electronics and accessories categories.
+* Maintain competitive discount strategies while prioritizing product quality.
+* Encourage customer reviews to improve product visibility and credibility.
+* Use category-level insights to optimize inventory and promotional planning.
+* Incorporate customer sentiment and brand-related features in future predictive models.
+
+---
+
+##  Conclusion
+
+This project demonstrates a complete data analytics workflow, including data cleaning, exploratory data analysis, feature engineering, visualization, and machine learning. The analysis reveals that while discounts and pricing strategies influence purchasing behavior, customer ratings are driven more by product quality and overall user experience. These insights can help businesses optimize pricing, inventory management, and customer engagement strategies.
+
 
 # Author
 
